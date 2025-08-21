@@ -18,7 +18,7 @@ class StartupNameApp extends StatelessWidget {
     );
   }
 }
-
+// another class
 class WordGeneratorScreen extends StatefulWidget {
   const WordGeneratorScreen({super.key});
 
